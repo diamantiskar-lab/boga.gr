@@ -1,0 +1,22 @@
+@font-face{font-family:Archivo;src:url(/fonts/archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+@font-face{font-family:Commissioner;src:url(/fonts/commissioner-greek.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0370-03FF,U+1F00-1FFF}
+*{box-sizing:border-box;margin:0}
+body{min-height:100vh;min-height:100svh;padding:clamp(20px,3.2vw,46px);display:flex;flex-direction:column;justify-content:space-between;gap:40px;background:#F6F7F6;color:#22262A;font:17px/1.5 Archivo,Commissioner,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}a:hover{color:#B8161B}
+:focus-visible{outline:2px solid #E0262B;outline-offset:4px}
+header{display:flex;justify-content:space-between;align-items:center}
+.lang{min-width:44px;min-height:44px;display:flex;align-items:center;justify-content:flex-end;font-weight:600;text-decoration:none}
+h1{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.marks,footer{width:100%;display:grid;grid-template-columns:75fr 100fr 100fr 108fr;column-gap:1.8%}
+.marks{list-style:none;padding:0}
+.marks svg{display:block;width:100%;height:auto;fill:#22262A;transition:fill .25s}
+.marks .on svg{fill:#E0262B}
+.marks span{display:block;margin-top:18px;font-size:clamp(16px,1.6vw,23px);font-weight:500}
+@media(hover:hover){.marks:hover .on svg{fill:#22262A}.marks li:hover svg,.marks .on:hover svg{fill:#E0262B}}
+footer{align-items:end}
+.art{display:block;width:92%;height:auto;fill:#22262A}
+.lede{grid-column:span 2;max-width:22ch;font-size:clamp(22px,2.2vw,32px);line-height:1.22;text-wrap:balance}
+.mail{display:inline-block;padding:10px 0;font-weight:600;text-underline-offset:5px}
+.c{color:#5C636A}
+@media(max-width:760px){.marks{grid-template-columns:1fr 1fr;row-gap:28px}.marks svg{width:auto;height:38vw}footer{grid-template-columns:1fr;row-gap:24px}.lede{grid-column:auto}.art{width:170px}}
+@media(prefers-reduced-motion:no-preference){.marks svg{animation:in .7s cubic-bezier(.2,.7,.2,1) backwards}.marks li:nth-child(2) svg{animation-delay:.08s}.marks li:nth-child(3) svg{animation-delay:.16s}.marks li:nth-child(4) svg{animation-delay:.24s}@keyframes in{from{opacity:0;transform:translateY(28px)}}}
